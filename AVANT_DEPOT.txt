@@ -1,0 +1,10 @@
+A FAIRE PAR LE GROUPE AVANT LE DEPOT FINAL
+
+1. Compléter les noms des 3 membres, le groupe de TP et l'année dans docs/rapport_source.md puis régénérer report.pdf si nécessaire.
+2. Tester le projet sur votre machine Linux de TP : make ; ./ocsh ; ./tests.sh.
+3. Tester les redirections <, >, >> ; les alias ; les variables ; $(...) ; le processus en arrière-plan et jobs.
+4. Filmer la démonstration demandée en demo.mp4 avec caméra ouverte. Le fichier vidéo n'est pas inclus : il faut réellement enregistrer les membres et la démonstration.
+5. Déposer le contenu du dossier dans un dépôt GitHub public, en ajoutant demo.mp4.
+6. Vérifier la complétion Tab dans un vrai terminal : elle complète les noms de fichiers du répertoire courant. Elle ne complète pas les commandes du PATH.
+7. Vérifier le script examples/control_flow.ocsh : les blocs if/for/while sont pris en charge dans une syntaxe pédagogique simplifiée, pas comme Bash complet.
+8. Le shell ne remplace pas Bash : heredoc, globbing complet, groupes de commandes et grammaire POSIX complète ne sont pas implémentés. Présenter ces limites honnêtement.

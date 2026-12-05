@@ -1,0 +1,5 @@
+ocsh
+*.o
+*.swp
+
+# demo.mp4 doit être ajouté au dépôt GitHub après enregistrement.

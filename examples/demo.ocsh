@@ -1,0 +1,8 @@
+# Démonstration automatique OCSH
+osinfo
+path
+say Bonjour depuis OCSH
+say hello > f.txt
+show f.txt
+show f.txt -> wc -l
+list
